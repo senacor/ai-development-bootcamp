@@ -1,0 +1,11 @@
+{
+  "name": "bdd",
+  "type": "module",
+  "scripts": {
+    "test": "bddgen && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "playwright-bdd": "latest"
+  }
+}
